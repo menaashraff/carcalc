@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #12304a;
+    padding: 30px;
+}
+.logo {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1261a0;
+    margin-bottom: 5px;
+}
+
+
+/* Page Title */
+
+.h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.h1 h1 {
+    font-size: 38px;
+    color: #1261a0;
+}
+
+
+/* Form */
+
+form {
+    width: 500px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 80, 150, 0.10);
+}
+
+
+/* Statement */
+
+.statment {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.statment h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+    color: #1261a0;
+}
+
+.statment p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Form Fields */
+
+.car-brand,
+.car-model,
+.car-price,
+.down-payment,
+.installment-period {
+    margin-bottom: 18px;
+}
+
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #12304a;
+}
+
+
+/* Inputs */
+
+input {
+    width: 100%;
+    height: 44px;
+
+    padding: 0 13px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+
+    background-color: white;
+
+    font-size: 15px;
+    color: #12304a;
+
+    outline: none;
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+input:focus {
+    border-color: #1976c9;
+    box-shadow: 0 0 0 2px rgba(25, 118, 201, 0.12);
+}
+
+
+/* Button */
+
+.btn {
+    width: 100%;
+    height: 46px;
+
+    border: none;
+    border-radius: 7px;
+
+    background-color: #1976c9;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #125a96;
+}
+
+
+/* Result Box */
+
+.result-box {
+    width: 500px;
+
+    margin-top: 0;
+
+    padding: 30px;
+
+    background-color: #1261a0;
+    color: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 80, 150, 0.15);
+}
+
+.result-box h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+
+
+/* Monthly Payment */
+
+.monthly-payment {
+    background-color: white;
+    color: #1261a0;
+
+    padding: 22px;
+
+    border-radius: 9px;
+
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.monthly-payment span {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.monthly-payment strong {
+    font-size: 28px;
+}
+
+
+/* Result Information */
+
+.result-info {
+    text-align: center;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.result-info p {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 5px 0;
+}
+.calculator {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px;
+    }
+
+    form,
+    .result-box {
+        width: 100%;
+    }
+
+    .h1 h1 {
+        font-size: 28px;
+    }
+}
